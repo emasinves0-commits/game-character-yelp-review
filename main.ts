@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // frosty two stars for a player who save-scums every conversation
 // until the nice dialogue option comes out.
 const review =
-  "★★☆☆☆ He saves before every conversation, then reloads until I say the nice thing. I have proposed 14 times. She keeps saying yes. I keep meaning no.";
+  "★★☆☆☆ He saves before every conversation and reloads until I say the nice thing. I've proposed to the blacksmith's daughter 14 times. She keeps saying yes. I keep meaning no.";
 
 const length = [...review].length;
 if (length < 1 || length > 199) {
